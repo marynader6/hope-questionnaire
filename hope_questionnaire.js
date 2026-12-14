@@ -21,7 +21,7 @@ document.getElementById('form').addEventListener('submit', event => {
     for (let i = 0; i < questions.length; i++) {
         const answer = document.querySelector(`input[name="q${i}"]:checked`);
         if (!answer) {
-            document.getElementById('error').textContent = 'من فضلك جاوبي على كل الأسئلة أولًا.';
+            document.getElementById('error').textContent = 'من فضلك جاوب على كل الأسئلة أولًا.';
             document.querySelectorAll('fieldset')[i].scrollIntoView({ behavior: 'smooth', block: 'center' });
             return;
         }
