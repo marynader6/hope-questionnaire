@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>مقياس الأمل</title>
+    <style>
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background: #f6f0fc;
+            color: #35294b;
+            margin: 0;
+            padding: 24px
+        }
+
+        main {
+            max-width: 760px;
+            margin: auto;
+            background: white;
+            padding: 28px;
+            border-radius: 20px;
+            box-shadow: 0 8px 28px #b7a2cc55
+        }
+
+        h1 {
+            color: #7544a0
+        }
+
+        fieldset {
+            border: 1px solid #e0d3ec;
+            border-radius: 12px;
+            margin: 16px 0;
+            padding: 18px
+        }
+
+        legend {
+            font-weight: bold;
+            line-height: 1.8
+        }
+
+        label {
+            display: inline-block;
+            margin: 8px 10px 4px 0;
+            cursor: pointer
+        }
+
+        button {
+            background: #7544a0;
+            color: white;
+            border: 0;
+            border-radius: 10px;
+            padding: 13px 25px;
+            font-size: 16px;
+            cursor: pointer
+        }
+
+        button:focus-visible,
+        input:focus-visible {
+            outline: 3px solid #ad80df
+        }
+
+        #result {
+            background: #f0e5fc;
+            padding: 20px;
+            border-radius: 14px;
+            margin-top: 20px
+        }
+
+        #error {
+            color: #a02245;
+            font-weight: bold
+        }
+
+        small {
+            color: #675b70
+        }
+
+        @media(max-width:500px) {
+            body {
+                padding: 10px
+            }
+
+            main {
+                padding: 16px
+            }
+
+            label {
+                display: block
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>🌷 مقياس الأمل</h1>
+        <p>اختاري الإجابة الأقرب لإحساسك خلال الفترة الأخيرة. مفيش إجابة صح أو غلط.</p>
+        <form id="form">
+            <div id="questions"></div>
+            <p id="error" role="alert"></p><button type="submit">إظهار نتيجتي 💜</button>
+        </form>
+        <section id="result" aria-live="polite" hidden></section>
+    </main>
+    <script src="hope_questionnaire.js"></script>
+</body>
+
+</html>
